@@ -8,8 +8,8 @@
   branch = feature/capgen-v1
 [submodule "ccpp/physics"]
   path = ccpp/physics
-  url = https://github.com/barlage/ccpp-physics
-  branch = SFSbeta3.0_land
+  url = https://github.com/NOAA-PSL/ccpp-physics
+  branch = sfs-beta4-c7
 [submodule "upp"]
   path = upp
   url = https://github.com/NOAA-PSL/UPP
